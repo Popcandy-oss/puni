@@ -1,0 +1,69 @@
+<!DOCTYPE html>
+<html lang="ja">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>自己紹介＆シンプルTODO・気分ログ</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <main class="container">
+    <!-- 自己紹介セクション -->
+    <section class="card profile-card" aria-labelledby="profile-heading">
+      <div class="profile-header">
+        <div class="avatar" aria-hidden="true">👋</div>
+        <div>
+          <p class="profile-label">ABOUT ME</p>
+          <h1 id="profile-heading" class="profile-name">あなたの名前（ニックネーム可）</h1>
+          <p class="profile-role">大学生 / Web制作・プログラミング勉強中</p>
+        </div>
+      </div>
+      <p class="profile-bio">
+        こんにちは！HTML・CSS・JavaScriptを使って、毎日ちょっと便利になるツールを作っています。最近はUIデザインやWebアプリ開発に興味があります。
+      </p>
+      <ul class="tag-list" aria-label="興味・スキル">
+        <li class="tag">HTML / CSS</li>
+        <li class="tag">JavaScript</li>
+        <li class="tag">デザイン・編集</li>
+        <li class="tag">イベント企画</li>
+      </ul>
+    </section>
+
+    <!-- 気分ログ -->
+    <section class="card" aria-labelledby="mood-heading">
+      <h2 id="mood-heading">今日の気分</h2>
+      <div class="mood-buttons" role="group" aria-label="気分の選択">
+        <button type="button" class="mood-btn" data-mood="😄 絶好調">😄 絶好調</button>
+        <button type="button" class="mood-btn" data-mood="🙂 まあまあ">🙂 まあまあ</button>
+        <button type="button" class="mood-btn" data-mood="😌 落ち着き">😌 落ち着き</button>
+        <button type="button" class="mood-btn" data-mood="😮‍💨 ちょっと疲れ">😮‍💨 ちょっと疲れ</button>
+      </div>
+      <p id="mood-status" class="mood-status">未選択</p>
+    </section>
+
+    <!-- TODOリスト -->
+    <section class="card" aria-labelledby="todo-heading">
+      <div class="todo-top">
+        <h2 id="todo-heading">やることリスト</h2>
+        <span id="todo-summary" class="summary">0 / 0 完了</span>
+      </div>
+
+      <form id="todo-form" class="todo-form">
+        <label for="todo-input" class="sr-only">新しいタスク</label>
+        <input
+          id="todo-input"
+          type="text"
+          placeholder="例：課題のメモをまとめる"
+          autocomplete="off"
+          required
+        />
+        <button type="submit" class="btn-primary">追加</button>
+      </form>
+
+      <ul id="todo-list" class="todo-list"></ul>
+    </section>
+  </main>
+
+  <script src="script.js"></script>
+</body>
+</html>
